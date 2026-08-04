@@ -3,7 +3,7 @@
     "version": "8.0.1",
     "description": "Which renders the contents in both web and devices",
     "dependencies": {
-        "@project-sunbird/telemetry-sdk": "^0.0.14",
+        "@project-sunbird/telemetry-sdk": "^2.0.1",
         "ajv": "^6.9.2",
         "audiosprite": "*",
         "download": "8.0.0",
@@ -62,7 +62,7 @@
         "imagemin-webpack-plugin": "^2.1.5",
         "jasmine-core": "^2.4.1",
         "jquery-mousewheel": "3.1",
-        "karma": "^0.13.22",
+        "karma": "^6.4.4",
         "karma-chrome-launcher": "^1.0.1",
         "karma-coverage": "^1.0.0",
         "karma-jasmine": "^1.0.2",
